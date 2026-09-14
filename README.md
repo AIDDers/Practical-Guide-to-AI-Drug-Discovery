@@ -19,6 +19,11 @@
 
 > *Audience: medical/bio researchers, students, ML engineers, and computational chemists interested in applying AI to drug discovery. After working through the notebooks you'll be able to build QSAR models on ChEMBL data, fine-tune ChemBERTa, train GNNs, run AutoDock-based docking & virtual screening, and combine literature mining with LLMs for target discovery.*
 
+### 구매 / Purchase
+
+- [교보문고 / Kyobo Book](https://product.kyobobook.co.kr/detail/S000221263887)
+- [메디컬플러스 / Medical plus](https://www.medicalplus.co.kr/book/book_view.asp?G_CODE=2089000000216)
+
 ---
 
 ## 목차 / Table of Contents
@@ -103,11 +108,3 @@
 노트북은 **2장 → 3장 → 4장 → 5장**의 순서로 학습하도록 설계되어 있습니다. 5장의 워크플로우 노트북들은 3장(분자/단백질 데이터 처리)과 4장(QSAR/ChemBERTa/GNN)에서 다룬 기법을 페니실린 내성이라는 하나의 케이스 스터디 위에서 연결합니다.
 
 > *Follow the notebooks linearly (Ch. 2 → 5). The Ch. 5 workflow notebooks weave the molecular / protein handling from Ch. 3 and the modeling techniques from Ch. 4 into a single penicillin-resistance case study.*
-
----
-
-## 라이선스 및 인용 / License & Citation
-
-본 코드는 *의료 바이오 연구자를 위한 AI 신약개발 실전 가이드* 교재의 코드입니다. 교재 인용 정보 및 라이선스는 추후 업데이트될 예정입니다.
-
-> *This repository is a companion to the textbook "AI Drug Discovery: A Practical Guide for Medical & Bio Researchers." Citation details and licensing will be added in a future update.*
