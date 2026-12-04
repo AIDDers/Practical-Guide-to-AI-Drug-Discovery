@@ -1,5 +1,18 @@
-# 의료 바이오 연구자를 위한 AI 신약개발 실전 가이드 — 실습 코드
-**AI-Aided Drug Discovery Notebooks**
+<div align="center">
+
+<img src="assets/book-cover.jpg" alt="의료 바이오 연구자를 위한 AI 신약개발 실전 가이드 표지" width="270">
+
+# 의료 바이오 연구자를 위한 AI 신약개발 실전 가이드
+
+**실습 코드 · AI-Aided Drug Discovery Notebooks**
+
+[![노트북 13개](https://img.shields.io/badge/노트북-13개-2ea44f)](https://github.com/AIDDers/Practical-Guide-to-AI-Drug-Discovery)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org)
+[![Google Colab](https://img.shields.io/badge/실행-Google%20Colab-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com)
+
+**[교보문고에서 구매](https://product.kyobobook.co.kr/detail/S000221263887)** · **[메디컬플러스에서 구매](https://www.medicalplus.co.kr/book/book_view.asp?G_CODE=2089000000216)**
+
+</div>
 
 본 저장소는 *의료 바이오 연구자를 위한 AI 신약개발 실전 가이드* 교재의 실습 코드를 담은 공식 리포지토리입니다. 파이썬·통계 기초부터 분자·단백질 데이터 처리, QSAR / ChemBERTa / GNN 모델링, 그리고 타겟발굴부터 가상 스크리닝까지 이어지는 신약개발 전 과정의 실습을 13개의 Jupyter 노트북으로 제공합니다.
 
@@ -18,13 +31,6 @@
 - 문헌 마이닝과 LLM을 결합한 **타겟 발굴 워크플로우**
 
 > *Audience: medical/bio researchers, students, ML engineers, and computational chemists interested in applying AI to drug discovery. After working through the notebooks you'll be able to build QSAR models on ChEMBL data, fine-tune ChemBERTa, train GNNs, run AutoDock-based docking & virtual screening, and combine literature mining with LLMs for target discovery.*
-
-### 구매 / Purchase
-
-- [교보문고 / Kyobo Book](https://product.kyobobook.co.kr/detail/S000221263887)
-- [메디컬플러스 / Medical plus](https://www.medicalplus.co.kr/book/book_view.asp?G_CODE=2089000000216)
-
----
 
 ## 목차 / Table of Contents
 
@@ -108,3 +114,11 @@
 노트북은 **2장 → 3장 → 4장 → 5장**의 순서로 학습하도록 설계되어 있습니다. 5장의 워크플로우 노트북들은 3장(분자/단백질 데이터 처리)과 4장(QSAR/ChemBERTa/GNN)에서 다룬 기법을 페니실린 내성이라는 하나의 케이스 스터디 위에서 연결합니다.
 
 > *Follow the notebooks linearly (Ch. 2 → 5). The Ch. 5 workflow notebooks weave the molecular / protein handling from Ch. 3 and the modeling techniques from Ch. 4 into a single penicillin-resistance case study.*
+
+---
+
+## 저자 / Authors
+
+**강성준 · 김도균 · 한진선** 공저 — 범문에듀케이션
+
+문의나 오류 제보는 [Issues](https://github.com/AIDDers/Practical-Guide-to-AI-Drug-Discovery/issues)에 남겨 주세요.
