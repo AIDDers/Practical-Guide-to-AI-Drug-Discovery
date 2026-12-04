@@ -33,17 +33,17 @@
 
 | 노트북 / Notebook | 내용 요약 / Summary | 주요 도구 / Key Libraries |
 |---|---|---|
-| **2.1 Python 기초 다지기** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1gi9kDpE7H3CpLA69rhMsY6k2AYL2WfDo/view?usp=sharing) | 자료형, 자료구조, 제어문, 함수, 클래스, pandas 데이터 처리 및 시각화 기초 / Python data types, collections, control flow, OOP, pandas and matplotlib basics | pandas, numpy, matplotlib, seaborn |
-| **2.3 통계 기초 다지기** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1-J9M3m3DAwugtf8I37B3VgObKlqbf2oO/view?usp=drive_link) | 기술통계, 정규성 검정, 가설검정(t-test, ANOVA), 회귀 진단, 분류 모델 평가 / Descriptive stats, normality and hypothesis tests, regression diagnostics, classification metrics | scipy, statsmodels, scikit-learn |
+| **2.1 Python 기초 다지기** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1gi9kDpE7H3CpLA69rhMsY6k2AYL2WfDo) | 자료형, 자료구조, 제어문, 함수, 클래스, pandas 데이터 처리 및 시각화 기초 / Python data types, collections, control flow, OOP, pandas and matplotlib basics | pandas, numpy, matplotlib, seaborn |
+| **2.3 통계 기초 다지기** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1-J9M3m3DAwugtf8I37B3VgObKlqbf2oO) | 기술통계, 정규성 검정, 가설검정(t-test, ANOVA), 회귀 진단, 분류 모델 평가 / Descriptive stats, normality and hypothesis tests, regression diagnostics, classification metrics | scipy, statsmodels, scikit-learn |
 
 ### 3장. 분자·단백질·데이터 다루기 / Working with Molecular Data
 신약개발에서 다루는 핵심 데이터 — 분자(SMILES), 단백질(PDB), 그리고 데이터셋 — 의 표현과 전처리를 학습합니다.
 
 | 노트북 / Notebook | 내용 요약 / Summary | 주요 도구 / Key Libraries |
 |---|---|---|
-| **3.1 분자다루기** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1i1mdX8oxi2DLe4oLMSPRGUpRMc1ZB5OL/view?usp=drive_link) | SMILES 파싱, RDKit 분자 디스크립터(217+), 핑거프린트(ECFP4, MACCS), 부분구조 검색, QED/SA Score / SMILES handling, RDKit descriptors and fingerprints, substructure search, drug-likeness metrics | RDKit, PubChemPy, NetworkX |
-| **3.2 단백질다루기** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/12LVN3TwustCffobDuVwqfRg7Qdku4drO/view?usp=drive_link) | PDB 구조 파싱, 서열 원-핫 인코딩, 접촉 맵(contact map), 3D voxel 그리드, py3Dmol 시각화 / PDB parsing, residue graphs, 3D voxel grids, structure visualization | Biopython, py3Dmol |
-| **3.3 데이터다루기** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1Mg7ILEwzSjxJPSkLMueVXza6bYLw7FLC/view?usp=drive_link) | ChEMBL 등 공개 데이터베이스에서 분자 데이터 수집·정제·전처리 / Collecting, cleaning, and preprocessing molecular datasets from public DBs | ChEMBL API, RDKit, pandas |
+| **3.1 분자다루기** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1i1mdX8oxi2DLe4oLMSPRGUpRMc1ZB5OL) | SMILES 파싱, RDKit 분자 디스크립터(217+), 핑거프린트(ECFP4, MACCS), 부분구조 검색, QED/SA Score / SMILES handling, RDKit descriptors and fingerprints, substructure search, drug-likeness metrics | RDKit, PubChemPy, NetworkX |
+| **3.2 단백질다루기** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/12LVN3TwustCffobDuVwqfRg7Qdku4drO) | PDB 구조 파싱, 서열 원-핫 인코딩, 접촉 맵(contact map), 3D voxel 그리드, py3Dmol 시각화 / PDB parsing, residue graphs, 3D voxel grids, structure visualization | Biopython, py3Dmol |
+| **3.3 데이터다루기** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Mg7ILEwzSjxJPSkLMueVXza6bYLw7FLC) | ChEMBL 등 공개 데이터베이스에서 분자 데이터 수집·정제·전처리 / Collecting, cleaning, and preprocessing molecular datasets from public DBs | ChEMBL API, RDKit, pandas |
 
 ### 4장. 머신러닝과 딥러닝 / ML & DL for Chemistry
 고전 ML부터 트랜스포머·GNN까지, 분자 물성/활성 예측의 핵심 모델링 기법을 다룹니다.
@@ -52,18 +52,18 @@
 |---|---|---|
 | **4.1 머신러닝 기반 QSAR모델링** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/15NAk1hrkKmb0-xOws5NpIGaZQwAVkVYw?usp=sharing) | ChEMBL JAK2 데이터로 회귀·분류 모델 비교: Linear/Ridge/SVR/RF/XGBoost/TabPFN / Compare regression & classification models on ChEMBL JAK2 pIC50 prediction | scikit-learn, XGBoost, TabPFN, RDKit |
 | **4.2 ChemBERTa: 화학을 위한 언어 모델** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1iSMIaqa_Y2I9VX3kR7s-z88ob_KuHzJ6?usp=sharing) | 사전학습된 ChemBERTa-77M을 SMILES 회귀 태스크로 파인튜닝 / Fine-tune pre-trained ChemBERTa on a SMILES regression task | Hugging Face Transformers, PyTorch Lightning |
-| **4.3 그래프 신경망 (Graph Neural Networks)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1GLMef2g7Fj9mPNsQqMGTp2GSsIPS25gJ/view?usp=sharing) | QM9에서 GCN·GIN 학습, ChemProp(D-MPNN) CLI 활용 / Train GCN/GIN on QM9, use ChemProp's D-MPNN pipeline | PyTorch Geometric, ChemProp, RDKit |
+| **4.3 그래프 신경망 (Graph Neural Networks)** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1GLMef2g7Fj9mPNsQqMGTp2GSsIPS25gJ) | QM9에서 GCN·GIN 학습, ChemProp(D-MPNN) CLI 활용 / Train GCN/GIN on QM9, use ChemProp's D-MPNN pipeline | PyTorch Geometric, ChemProp, RDKit |
 
 ### 5장. 신약개발 워크플로우 / Drug Discovery Workflow
 앞 장의 도구를 엮어 **타겟 발굴 → 화합물 평가 → 결합 예측 → 가상 스크리닝 → 최적화**의 실제 신약개발 파이프라인을 단일 케이스 스터디(페니실린 내성)로 따라갑니다.
 
 | 노트북 / Notebook | 내용 요약 / Summary | 주요 도구 / Key Libraries |
 |---|---|---|
-| **5.1 타겟발굴** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1YBX1XrSQ853MLMItCLvElk-iUQy-vtjv/view?usp=drive_link) | PubMed 문헌 마이닝 + LLM(Gemini)으로 페니실린 내성 타겟 식별 및 가중치 순위 / PubMed mining combined with an LLM to extract and rank drug targets | Biopython (Entrez), Google GenAI |
-| **5.2 초기 화합물 평가** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1szl3b9b0qu7yF5_HFg4tcnf9uHKn8wEU/view?usp=drive_link) | Lipinski 규칙, QED, SA Score, PAINS 필터 등 약물성 평가 / Drug-likeness, synthetic accessibility, and PAINS filtering | RDKit, SA_Score |
-| **5.3 타겟결합예측** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1vvg4HEusdauMCl-RH3lRXLZ8EHKlUaFQ/view?usp=drive_link) | AutoDock Vina로 도킹: 리간드 3D 생성, PDBQT 변환, redocking 및 apo/holo 비교 검증 / Molecular docking with AutoDock Vina, including redocking validation | AutoDock Vina, OpenBabel, RDKit, py3Dmol |
-| **5.4 대규모 탐색** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1CEN5Hex5Pl4aiAyxAKerM57VTPOp4lq3/view?usp=drive_link) | β-락탐 1,000개 화합물의 GPU 도킹, 두 타겟(6BSR/1IYS) 선택성 분석 / GPU-accelerated virtual screening of 1,000 compounds across two targets for selectivity | AutoDock-GPU, AutoGrid, RDKit, pandas |
-| **5.5 후보물질 최적화** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1Mv4q20_0QuX0mchuim05hBGx_kzqwbfv/view?usp=drive_link) | 선정된 히트 화합물의 구조 기반 최적화 / Structure-based optimization of selected hit compounds | RDKit |
+| **5.1 타겟발굴** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1YBX1XrSQ853MLMItCLvElk-iUQy-vtjv) | PubMed 문헌 마이닝 + LLM(Gemini)으로 페니실린 내성 타겟 식별 및 가중치 순위 / PubMed mining combined with an LLM to extract and rank drug targets | Biopython (Entrez), Google GenAI |
+| **5.2 초기 화합물 평가** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1szl3b9b0qu7yF5_HFg4tcnf9uHKn8wEU) | Lipinski 규칙, QED, SA Score, PAINS 필터 등 약물성 평가 / Drug-likeness, synthetic accessibility, and PAINS filtering | RDKit, SA_Score |
+| **5.3 타겟결합예측** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1vvg4HEusdauMCl-RH3lRXLZ8EHKlUaFQ) | AutoDock Vina로 도킹: 리간드 3D 생성, PDBQT 변환, redocking 및 apo/holo 비교 검증 / Molecular docking with AutoDock Vina, including redocking validation | AutoDock Vina, OpenBabel, RDKit, py3Dmol |
+| **5.4 대규모 탐색** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1CEN5Hex5Pl4aiAyxAKerM57VTPOp4lq3) | β-락탐 1,000개 화합물의 GPU 도킹, 두 타겟(6BSR/1IYS) 선택성 분석 / GPU-accelerated virtual screening of 1,000 compounds across two targets for selectivity | AutoDock-GPU, AutoGrid, RDKit, pandas |
+| **5.5 후보물질 최적화** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Mv4q20_0QuX0mchuim05hBGx_kzqwbfv) | 선정된 히트 화합물의 구조 기반 최적화 / Structure-based optimization of selected hit compounds | RDKit |
 
 ---
 
